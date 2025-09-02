@@ -3,7 +3,8 @@ import { useEffect, useState } from "react";
 function LoadingScreenAnimation({ onComplete }) {
   const [text, setText] = useState("");
 
-  const fullText = "Glad to have you here!";
+  const fullText = "Design. Develop. Deploy.";
+
 
   useEffect(() => {
     let index = 0;

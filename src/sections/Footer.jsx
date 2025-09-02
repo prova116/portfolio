@@ -15,21 +15,22 @@ function Footer() {
             <FaXTwitter />
           </a>
           <a
-            href="https://twitter.com/yourprofile"
+            href="https://www.linkedin.com/in/sumaiya-aftab-193333271/"
             className="border p-2 text-2xl rounded hover:-translate-y-2 transition-all bg-blue-700 text-white "
             target="_blank"
           >
             <SlSocialLinkedin />
           </a>
           <a
-            href="https://twitter.com/yourprofile"
+            href="https://github.com/prova116"
             className="border p-2 text-2xl rounded hover:-translate-y-2 transition-all bg-gray-800 text-white "
             target="_blank"
           >
             <FaSquareGithub />
           </a>
         </div>
-        <p>@ 2025 Ishaq. All rights reserved. </p>
+        <p>@ 2025 Sumaiya.
+           All rights reserved. </p>
       </div>
     </footer>
   );
