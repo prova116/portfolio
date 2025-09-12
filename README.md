@@ -12,7 +12,8 @@ Hi 👋, I'm **Sumaiya Aftab Prova** – Full Stack Developer and CSE student at
 - 🌱 Learning **.NET**, **DevOps**, **Cloud**, and **Blockchain**  
 - 💻 Passionate about Full Stack Development and UI/UX  
 - 💬 Ask me about **React**, **Laravel**, **Firebase**, **Flutter**, etc.  
-- 📫 Reach me at **sumaiyaprova116@gmail.com**  
+- 📫 Reach me at **sumaiyaprova116@gmail.com**
+- 💁🏻‍♀️see my portfolio at https://portfoliosumaiyaaftab.netlify.app/
 
 ---
 
