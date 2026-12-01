@@ -1,49 +1,59 @@
 import { useState } from "react";
 import RevealOnScroll from "../Ui/RevealOnScroll";
 
-// You can also add local images later if you want logos/screenshots
-import mydapp from "../assets/hi.jpeg";
-import eventmanagement from "../assets/hi.jpeg";
-import eventmanage from "../assets/hi.jpeg";
-import gradeSheet from "../assets/hi.jpeg";
-import cookin from "../assets/hi.jpeg";
+import placeholder from "../assets/hi.jpeg";
 
 function Projects() {
   const [projects] = useState([
     {
-      image: mydapp,
+      image: placeholder,
+      name: "TrustStream",
+      brief:
+        "Decentralized news-streaming platform with C2PA-signed media, multi-organization approval, tamper reporting and public verify-by-upload. Published at IEEE ICCIT 2026.",
+      link: "https://github.com/prova116/truststream",
+      demo: "https://truststream-xi.vercel.app/",
+      tech: ["Node.js", "Express", "React", "Hyperledger Fabric", "C2PA", "IPFS"],
+    },
+    {
+      image: placeholder,
+      name: "CampusCareerLink",
+      brief:
+        "University job portal with role-based access (admin, staff, student), job posting and search, application shortlisting and email notifications. Worked on backend and frontend (team project).",
+      link: "https://github.com/nabihatahsin101/CampusCareerLink",
+      tech: ["Laravel", "PHP", "React", "Vite", "MySQL"],
+    },
+    {
+      image: placeholder,
       name: "My DApp",
-      brief: "A decentralized application built with Web3 and Ethereum.",
+      brief:
+        "Ethereum dApp for smart-contract interaction, crypto transfers and real-time transaction viewing.",
       link: "https://github.com/prova116/my-dapp",
-      tech: ["JavaScript", "Web3", "Metamask"],
+      demo: "https://cypro23.netlify.app",
+      tech: ["React", "Vite", "Solidity", "Web3.js", "Ethereum"],
     },
     {
-      image: eventmanagement,
-      name: "Event Management (Private)",
-      brief: "Event management system for handling bookings and scheduling.",
-      link: "https://github.com/prova116/eventmanagement",
-      tech: ["JavaScript", "Node.js", "MongoDB"],
+      image: placeholder,
+      name: "CrystalCarCare",
+      brief:
+        "Car-care service booking web application with customer booking and admin management (team project).",
+      link: "https://github.com/nabihatahsin101/CrystalCarCare",
+      tech: ["C#", "ASP.NET MVC", "SQL Server", "JavaScript"],
     },
     {
-      image: eventmanage,
-      name: "Event Manage",
-      brief: "Lightweight event management web app.",
-      link: "https://github.com/prova116/eventmanage",
-      tech: ["JavaScript", "Express", "React"],
-    },
-    {
-      image: gradeSheet,
-      name: "Student Grade Sheet App",
-      brief: "C# app for managing and calculating student grades.",
-      link: "https://github.com/prova116/StudentGradeSheetApp",
-      tech: ["C#", ".NET", "WinForms"],
-    },
-    {
-      image: cookin,
+      image: placeholder,
       name: "CookIN",
-      brief: "Food recipe and cooking guide app built with Flutter.",
+      brief: "Cross-platform food-delivery mobile app with ordering and order tracking.",
       link: "https://github.com/prova116/CookIN",
-      tech: ["Dart", "Flutter"],
+      tech: ["Flutter", "Dart"],
+    },
+    {
+      image: placeholder,
+      name: "Indoor Plant Corner",
+      brief:
+        "Interactive 3D scene of a potted houseplant in a room, built for the Computer Graphics Lab.",
+      link: "https://github.com/prova116/CSE4204-Project22-IndoorPlantCorner",
+      demo: "https://prova116.github.io/CSE4204-Project22-IndoorPlantCorner/",
+      tech: ["Three.js", "JavaScript"],
     },
   ]);
 
@@ -82,7 +92,7 @@ function Projects() {
                   href={project.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex flex-col items-center gap-3 border-2 border-white/10 hover:border-blue-500/30 hover:shadow-[9_2px_8px_rgba(59,130,22.46,0.2)] cursor-pointer rounded-xl p-3"
+                  className="flex flex-col items-center gap-3 border-2 border-white/10 hover:border-blue-500/30 hover:shadow-[9_2px_8px_rgba(59,130,22.46,0.2)] cursor-pointer rounded-xl p-3 w-full"
                 >
                   <img
                     src={project.image}
@@ -91,6 +101,17 @@ function Projects() {
                   />
                   <p className="text-gray-200 font-bold">View Project</p>
                 </a>
+
+                {project.demo && (
+                  <a
+                    href={project.demo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-3 text-sm text-blue-400 hover:text-blue-300 underline"
+                  >
+                    Live Demo ↗
+                  </a>
+                )}
               </div>
             ))}
           </div>
