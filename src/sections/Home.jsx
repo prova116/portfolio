@@ -19,13 +19,16 @@ function Home() {
 
   {/* Text */}
   <div className="font-mono z-10 px-4">
-    <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold mb-6 bg-gradient-to-r from-teal-400 via-blue-500 to-indigo-600 bg-clip-text text-transparent leading-tight">
+    <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold mb-2 bg-gradient-to-r from-teal-400 via-blue-500 to-indigo-600 bg-clip-text text-transparent leading-tight">
       I am Sumaiya Aftab
     </h1>
+    <p className="text-gray-400 text-lg mb-6">
+      CSE Graduate @ AUST • Full-Stack Developer • Researcher (IEEE ICCIT 2026)
+    </p>
     <p className="text-gray-300 text-lg mb-8 max-w-lg mx-auto">
-      I am a full-stack developer who loves creating interactive, scalable web
-      applications. My purpose is to build solutions that offer dynamic UI,
-      high performance, and delightful UX.
+      I build and deploy full-stack web, mobile and blockchain applications,
+      and research trustworthy AI and blockchain systems. Currently looking
+      for technology and data internships.
     </p>
         <div className="flex justify-center items-center space-x-4">
           <a

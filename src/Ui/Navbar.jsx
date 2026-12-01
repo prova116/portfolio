@@ -42,6 +42,12 @@ function Navbar({ isMenuOpen, setIsMenuOpen }) {
                 Projects
               </a>
               <a
+                href="#github"
+                className="text-gray-300 text-lg hover:text-xl hover:text-white transition-all"
+              >
+                GitHub
+              </a>
+              <a
                 href="#contact"
                 className="text-gray-300 text-lg hover:text-xl hover:text-white transition-all"
               >

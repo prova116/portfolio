@@ -6,6 +6,7 @@ import Home from "./sections/Home";
 import AnimationWaves from "./Ui/AnimationWaves";
 import About from "./sections/About";
 import Projects from "./sections/Projects";
+import GithubStats from "./sections/GithubStats";
 import { Contact } from "./sections/Contact";
 import RevealOnScroll from "./Ui/RevealOnScroll";
 import Footer from "./sections/Footer";
@@ -26,6 +27,7 @@ function App() {
       </RevealOnScroll>
       <About />
       <Projects />
+      <GithubStats />
       <Contact />
       <Footer />
     </>
