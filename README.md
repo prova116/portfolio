@@ -11,7 +11,7 @@ Hi 👋, I'm **Sumaiya Aftab**, a Computer Science and Engineering graduate from
 ## 🔍 About Me
 
 - 🎓 B.Sc. in CSE, AUST (Nov 2022 – Dec 2026), CGPA 3.641 / 4.00 (up to Year 4, Semester 1)
-- 📄 Three papers accepted at **IEEE ICCIT 2026** (two oral, one poster) and a first-author journal manuscript under review
+- 📄 Two papers accepted at **IEEE ICCIT 2026** (one oral, one poster), a third conditionally accepted, and a first-author journal manuscript under review
 - 🔬 Research interests: blockchain and distributed trust, media provenance, Bengali NLP and retrieval-augmented generation
 - 💼 Looking for **technology and data internships**
 - 📫 Reach me at **sumaiyaprova116@gmail.com**
@@ -20,7 +20,7 @@ Hi 👋, I'm **Sumaiya Aftab**, a Computer Science and Engineering graduate from
 
 ## 📄 Publications
 
-1. "CCRM: A Staleness-Bounded Gossip Protocol for Scalable Cross-Chain Verifiable Credential Revocation," *IEEE ICCIT 2026*. **Accepted, Oral**
+1. "CCRM: A Staleness-Bounded Gossip Protocol for Scalable Cross-Chain Verifiable Credential Revocation," *IEEE ICCIT 2026*. **Conditionally Accepted, Oral**
 2. "Provenance-Oriented Bengali RAG with Cross-Lingual Multi-View Retrieval and Citation Support Analysis," *IEEE ICCIT 2026*. **Accepted, Oral**
 3. "TrustStream: Decentralized Trust and Provenance for C2PA-Compliant Digital News Streaming," *IEEE ICCIT 2026*. **Accepted, Poster**
 4. S. Aftab, M. N. Hossain, and S. Reno, "Causal Provenance Chain (CPC): A Blockchain-Based Evidence Chain for Real-World Image Authenticity," *Engineering Reports*, Wiley. **Under Review**

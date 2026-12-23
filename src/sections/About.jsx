@@ -28,7 +28,7 @@ const publications = [
     title:
       "CCRM: A Staleness-Bounded Gossip Protocol for Scalable Cross-Chain Verifiable Credential Revocation",
     venue: "IEEE ICCIT 2026",
-    status: "Accepted, Oral",
+    status: "Conditionally Accepted, Oral",
   },
   {
     title:
@@ -106,8 +106,8 @@ function About() {
               Engineering graduate from Ahsanullah University of Science and
               Technology (AUST). I build and deploy full-stack web, mobile and
               blockchain applications, and I have co-authored{" "}
-              <strong>three research papers accepted at IEEE ICCIT 2026</strong>{" "}
-              plus a first-author journal manuscript under review.
+              <strong>two research papers accepted at IEEE ICCIT 2026</strong>,
+              with a third conditionally accepted, plus a first-author journal manuscript under review.
             </p>
             <p className="text-gray-300 mb-4 text-lg">
               I enjoy turning complex problems into working software, and I am
