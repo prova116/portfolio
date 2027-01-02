@@ -11,7 +11,7 @@ Hi 👋, I'm **Sumaiya Aftab**, a Computer Science and Engineering graduate from
 ## 🔍 About Me
 
 - 🎓 B.Sc. in CSE, AUST (Nov 2022 – Dec 2026), CGPA 3.641 / 4.00 (up to Year 4, Semester 1)
-- 📄 Two papers accepted at **IEEE ICCIT 2026** (one oral, one poster), a third conditionally accepted, and a first-author journal manuscript under review
+- 📄 Two papers presented at **IEEE ICCIT 2026** (one oral, one poster), and a journal manuscript under review
 - 🔬 Research interests: blockchain and distributed trust, media provenance, Bengali NLP and retrieval-augmented generation
 - 💼 Looking for **technology and data internships**
 - 📫 Reach me at **sumaiyaprova116@gmail.com**
@@ -20,9 +20,9 @@ Hi 👋, I'm **Sumaiya Aftab**, a Computer Science and Engineering graduate from
 
 ## 📄 Publications
 
-1. "CCRM: A Staleness-Bounded Gossip Protocol for Scalable Cross-Chain Verifiable Credential Revocation," *IEEE ICCIT 2026*. **Conditionally Accepted, Oral**
-2. "Provenance-Oriented Bengali RAG with Cross-Lingual Multi-View Retrieval and Citation Support Analysis," *IEEE ICCIT 2026*. **Accepted, Oral**
-3. "TrustStream: Decentralized Trust and Provenance for C2PA-Compliant Digital News Streaming," *IEEE ICCIT 2026*. **Accepted, Poster**
+1. "CCRM: A Staleness-Bounded Gossip Protocol for Scalable Cross-Chain Verifiable Credential Revocation." **Unpublished Manuscript**
+2. "Provenance-Oriented Bengali RAG with Cross-Lingual Multi-View Retrieval and Citation Support Analysis," *IEEE ICCIT 2026*. **Presented, Oral**
+3. "TrustStream: Decentralized Trust and Provenance for C2PA-Compliant Digital News Streaming," *IEEE ICCIT 2026*. **Presented, Poster**
 4. S. Aftab, M. N. Hossain, and S. Reno, "Causal Provenance Chain (CPC): A Blockchain-Based Evidence Chain for Real-World Image Authenticity," *Engineering Reports*, Wiley. **Under Review**
 
 ---
@@ -39,11 +39,11 @@ Hi 👋, I'm **Sumaiya Aftab**, a Computer Science and Engineering graduate from
 
 ## 🖼️ Projects
 
-### **TrustStream**
+### **TrustStream** (team thesis project)
 - Decentralized news-streaming platform with C2PA-signed media, multi-organization approval, tamper reporting and public verify-by-upload
-- ~4.6 s initial playback; published at IEEE ICCIT 2026
+- ~4.6 s initial playback; presented at IEEE ICCIT 2026
 - Tech: Node.js, Express, React, Hyperledger Fabric, C2PA, IPFS
-- [GitHub](https://github.com/prova116/truststream) · [Live](https://truststream-xi.vercel.app/)
+- [GitHub](https://github.com/nahidhossain143/TrustStream)
 
 ### **CampusCareerLink** (team project)
 - University job portal with role-based access (admin, staff, student), job posting and search, application shortlisting and email notifications
@@ -53,7 +53,7 @@ Hi 👋, I'm **Sumaiya Aftab**, a Computer Science and Engineering graduate from
 
 ### **My DApp**
 - Ethereum dApp for smart-contract interaction, crypto transfers and real-time transaction viewing
-- Tech: React, Vite, Solidity, Web3.js
+- Tech: React, Vite, Solidity, ethers.js
 - [GitHub](https://github.com/prova116/my-dapp) · [Live](https://cypro23.netlify.app)
 
 ### **CrystalCarCare** (team project)
@@ -69,7 +69,7 @@ Hi 👋, I'm **Sumaiya Aftab**, a Computer Science and Engineering graduate from
 ### **Indoor Plant Corner**
 - Interactive 3D scene of a potted houseplant in a room, built for the Computer Graphics Lab
 - Tech: Three.js, JavaScript
-- [GitHub](https://github.com/prova116/CSE4204-Project22-IndoorPlantCorner) · [Live](https://prova116.github.io/CSE4204-Project22-IndoorPlantCorner/)
+- [GitHub](https://github.com/prova116/CSE4204-Project22-IndoorPlantCorner)
 
 ---
 
@@ -92,7 +92,7 @@ Hi 👋, I'm **Sumaiya Aftab**, a Computer Science and Engineering graduate from
 
 ## 🛠️ Built With
 
-React 19, Vite, Tailwind CSS 4, react-icons. Deployed on Netlify (auto-deploys on push to `main`).
+React 19 and Vite. Deployed on Netlify (auto-deploys on push to `main`).
 
 ## 📫 How to Run Locally
 
